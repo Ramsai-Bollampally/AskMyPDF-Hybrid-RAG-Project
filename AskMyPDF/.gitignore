@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+chroma_db/
+faiss_index/
+.streamlit/secrets.toml
+*.pem
+*.key
+*.pdf

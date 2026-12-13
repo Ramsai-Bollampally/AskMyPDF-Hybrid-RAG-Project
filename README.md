@@ -110,6 +110,11 @@ Steps 1 and 9 require an LLM API key. Steps 2, 3 and 7–9 require a PDF. The de
 
 OCR support, persistent indexing, conversational retrieval, automated RAG evaluation, and deployment with authentication.
 
+#SCREEN-SHOTS
+# RAG INDEXED PAGES
+# RAG QUESTION ANSWERING
+# RAG QUESTION AND ANSWERS
+
 ## Acknowledgments
 
 Codegnan Open Saturday — Episode 06.
